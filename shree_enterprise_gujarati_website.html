@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111114">
+  <meta name="description" content="શ્રી Enterprise, પાલનપુર — RTO, વીમા, વાહન લોન, લાઇસન્સ, ડિજિટલ માર્કેટિંગ અને કમ્પ્યુટર સર્વિસ માટે વિશ્વસનીય સેવા.">
+  <title>શ્રી Enterprise | પાલનપુર</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#111114;--panel:#1b1b20;--orange:#f4772c;--orange2:#ff9a45;--cream:#fff8f1;--muted:#b8b4b0;--line:rgba(255,255,255,.11)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:#fff;font-family:"Noto Sans Gujarati",sans-serif;line-height:1.75}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{border-bottom:1px solid var(--line);background:#0c0c0f}
+    .topbar-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:11px 0;font-size:13px;color:#d7d2ce}
+    .topbar a:hover{color:var(--orange2)}
+    header{position:sticky;top:0;z-index:10;background:rgba(17,17,20,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800}
+    .brand-mark{width:43px;height:43px;border:1px solid var(--orange);border-radius:13px;display:grid;place-items:center;color:var(--orange2);font-size:25px}
+    .brand-name{font-size:21px;line-height:1.15}.brand-name small{display:block;font:600 9px/1.8 Arial,sans-serif;letter-spacing:4px;color:var(--orange2)}
+    nav{display:flex;gap:25px;font-size:14px;color:#ddd}
+    nav a:hover{color:var(--orange2)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:9px;background:var(--orange);color:#17110d;font-weight:800;border:1px solid var(--orange);transition:.2s}
+    .btn:hover{background:var(--orange2);transform:translateY(-2px)}
+    .btn-outline{background:transparent;color:white;border-color:#5b514a}
+    .hero{position:relative;overflow:hidden;padding:100px 0 88px;background:radial-gradient(ellipse at 78% 25%,rgba(244,119,44,.19),transparent 34%),linear-gradient(120deg,#141418,#101013 70%)}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(244,119,44,.17);border-radius:50%;right:-140px;top:-190px;box-shadow:0 0 0 38px rgba(244,119,44,.025),0 0 0 78px rgba(244,119,44,.02)}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:50px;position:relative;z-index:1}
+    .eyebrow{color:var(--orange2);font-size:14px;font-weight:700;letter-spacing:.4px}
+    h1{font-size:clamp(39px,6vw,66px);line-height:1.2;margin:17px 0 20px;font-weight:800;letter-spacing:-1px}
+    h1 span{color:var(--orange2)}
+    .hero p{max-width:650px;color:#c9c3be;font-size:18px;margin:0 0 30px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-card{background:linear-gradient(145deg,#242329,#17171c);border:1px solid rgba(255,154,69,.35);border-radius:22px;padding:30px;box-shadow:0 25px 80px #0007;transform:rotate(2deg)}
+    .hero-card .om{font-size:54px;color:var(--orange2);line-height:1}
+    .hero-card h2{font-size:28px;margin:13px 0 3px}
+    .hero-card .sub{font:600 11px Arial,sans-serif;letter-spacing:5px;color:var(--orange2)}
+    .hero-card hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+    .hero-card p{font-size:14px;margin:0;color:#d0c9c3}
+    .section{padding:82px 0}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+    .section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.3;margin:10px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .services{background:#f7f3ee;color:#171419}
+    .services .section-head p{color:#6f6862}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:white;border:1px solid #eee5dd;border-radius:15px;padding:25px;transition:.22s;min-height:220px}
+    .service:hover{transform:translateY(-5px);box-shadow:0 15px 35px #39200d14;border-color:#f4b184}
+    .service-icon{width:47px;height:47px;display:grid;place-items:center;border-radius:13px;background:#fff0e5;color:#d95e18;font-size:24px;margin-bottom:15px}
+    .service h3{font-size:19px;margin:0 0 9px}
+    .service p{font-size:14px;line-height:1.8;color:#655e59;margin:0}
+    .tagline{padding:30px 0;background:#201a17;border-top:1px solid #493025;border-bottom:1px solid #493025}
+    .tagline-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .tagline h2{font-size:24px;margin:0}.tagline p{color:#c8bcb4;margin:4px 0 0;font-size:14px}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center}
+    .about-art{border-radius:20px;min-height:320px;padding:35px;background:linear-gradient(145deg,#302019,#17171b);border:1px solid #69432e;display:flex;flex-direction:column;justify-content:space-between}
+    .about-art strong{font-size:62px;color:var(--orange2);line-height:1}
+    .about-art span{font-size:12px;letter-spacing:5px;color:#d9a27e;font-family:Arial,sans-serif}
+    .about-copy h2{font-size:36px;line-height:1.3;margin:10px 0 15px}
+    .about-copy p{color:#c4bfbb}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+    .checks span{font-size:14px;color:#eee}.checks b{color:var(--orange2);margin-right:7px}
+    .contact{background:#f7f3ee;color:#171419}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .contact-card{background:#fff;border:1px solid #eee5dd;border-radius:16px;padding:28px}
+    .contact-card h3{font-size:22px;margin:0 0 18px}
+    .contact-line{display:flex;gap:13px;margin:16px 0;align-items:flex-start}
+    .contact-line i{font-style:normal;width:39px;height:39px;flex:0 0 39px;border-radius:11px;background:#fff0e5;display:grid;place-items:center;color:#d95e18}
+    .contact-line small{display:block;color:#827971;font-size:12px}
+    .contact-line strong{font-size:15px;overflow-wrap:anywhere}
+    .contact-card .btn{margin-top:12px}
+    footer{padding:25px 0;color:#a9a19a;font-size:13px}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .float-wa{position:fixed;right:20px;bottom:20px;z-index:20;background:#20b85a;color:white;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:700 24px Arial,sans-serif;box-shadow:0 8px 25px #0006}
+    @media(max-width:850px){nav{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-card{max-width:390px;transform:none}.service-grid{grid-template-columns:repeat(2,1fr)}.about-art{min-height:240px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}.topbar-inner{font-size:11px}.nav{height:67px}.nav>.btn{padding:10px 12px;font-size:12px}.brand-name{font-size:18px}.hero{padding:72px 0 65px}.hero p{font-size:16px}.section{padding:62px 0}.service-grid,.contact-grid{grid-template-columns:1fr}.service{min-height:0}.tagline-inner{align-items:flex-start;flex-direction:column}.about-copy h2{font-size:30px}.checks{grid-template-columns:1fr}.contact-card{padding:22px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap topbar-inner">
+    <span>પાલનપુરમાં તમારી વિશ્વસનીય સેવા</span>
+    <a href="tel:+919909910591">કૉલ કરો: +91 99099 10591</a>
+  </div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home"><span class="brand-mark">શ્રી</span><span class="brand-name">શ્રી Enterprise<small>SHREE ENTERPRISE</small></span></a>
+    <nav><a href="#home">હોમ</a><a href="#services">અમારી સેવાઓ</a><a href="#about">અમારા વિશે</a><a href="#contact">સંપર્ક</a></nav>
+    <a class="btn" href="https://wa.me/919909910591?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%2C%20મને%20તમારી%20સેવા%20વિશે%20માહિતી%20જોઈએ%20છે." target="_blank" rel="noopener">WhatsApp કરો ↗</a>
+  </div></header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">તમારા દરેક કામ માટે એક જ સરનામું</div>
+        <h1>વિશ્વાસ સાથે સેવા,<br><span>સરળતાથી દરેક કામ.</span></h1>
+        <p>RTO, વીમા, વાહન લોનથી લઈને ડિજિટલ માર્કેટિંગ, ટાઇપિંગ અને કમ્પ્યુટર સર્વિસ સુધી — તમારી જરૂરિયાત માટે અમે અહીં છીએ.</p>
+        <div class="hero-actions"><a class="btn" href="#services">અમારી સેવાઓ જુઓ ↓</a><a class="btn btn-outline" href="tel:+919909910591">હમણાં કૉલ કરો</a></div>
+      </div>
+      <div class="hero-card"><div class="om">શ્રી</div><h2>શ્રી Enterprise</h2><div class="sub">YOUR SERVICE PARTNER</div><hr><p>RTO • Insurance • Vehicle Loan<br>Digital Work • Computer Services</p></div>
+    </div></section>
+
+    <section class="section services" id="services"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">અમે શું કરીએ છીએ</div><h2>અમારી સેવાઓ</h2><p>તમારા વ્યક્તિગત અને વ્યવસાયિક કામ માટે વિવિધ સેવાઓ એક જ સ્થળે.</p></div>
+      <div class="service-grid">
+        <article class="service"><div class="service-icon">🚘</div><h3>RTO અને વાહન સેવાઓ</h3><p>લાયસન્સ, હેવી લાયસન્સ, લાયસન્સ રિન્યુઅલ, ગાડી ટ્રાન્સફર, RC સંબંધિત કામ, ફિટનેસ અને PUC.</p></article>
+        <article class="service"><div class="service-icon">🛡️</div><h3>વીમા અને વાહન લોન</h3><p>ગાડીનો વીમો, હેલ્થ ઇન્સ્યોરન્સ તેમજ વિવિધ પ્રકારના વીમા અને લોન માટે સહાય.</p></article>
+        <article class="service"><div class="service-icon">📣</div><h3>માર્કેટિંગ અને સોફ્ટવેર વર્ક</h3><p>વોટ્સએપ માર્કેટિંગ, માર્કેટિંગ મેસેજ, વોઇસ કોલ મેસેજ અને વિવિધ પ્રકારનું સોફ્ટવેર વર્ક.</p></article>
+        <article class="service"><div class="service-icon">⌨️</div><h3>જોબ વર્ક અને ટાઇપિંગ</h3><p>ગુજરાતી, અંગ્રેજી અને હિન્દી ટાઇપિંગ, ડેટા એન્ટ્રી તથા ઓનલાઇન ફોર્મ ભરવાની સેવા.</p></article>
+        <article class="service"><div class="service-icon">🖥️</div><h3>કમ્પ્યુટર અને સોફ્ટવેર સર્વિસ</h3><p>કમ્પ્યુટર, CCTV કેમેરા, પ્રિન્ટર તથા કમ્પ્યુટર સર્વિસ અને રિપેરિંગ.</p></article>
+        <article class="service"><div class="service-icon">🧾</div><h3>અન્ય સેવાઓ</h3><p>વાર્ષિક સર્વિસ કોન્ટ્રાક્ટ અને ઓડિટ સોફ્ટવેર સંબંધિત કામ માટે સંપર્ક કરો.</p></article>
+      </div>
+    </div></section>
+
+    <section class="tagline"><div class="wrap tagline-inner"><div><h2>તમારું કામ, અમારી જવાબદારી.</h2><p>સેવાની વિગતો અને જરૂરી દસ્તાવેજો જાણવા આજે જ સંપર્ક કરો.</p></div><a class="btn" href="https://wa.me/919909910591" target="_blank" rel="noopener">WhatsApp પર પૂછો ↗</a></div></section>
+
+    <section class="section" id="about"><div class="wrap about-grid">
+      <div class="about-art"><strong>શ્રી</strong><div><span>SHREE ENTERPRISE</span><h2>એક જ સ્થળે<br>અનેક સેવાઓ.</h2></div></div>
+      <div class="about-copy"><div class="eyebrow">અમારા વિશે</div><h2>તમારા કામને સરળ બનાવવાનો અમારો પ્રયાસ</h2><p>શ્રી Enterprise, પાલનપુર ખાતે RTO અને વીમા સંબંધિત કામ, ડિજિટલ સેવાઓ, ટાઇપિંગ, કમ્પ્યુટર સર્વિસ અને અન્ય વ્યવસાયિક જરૂરિયાતો માટે સહાય પૂરી પાડે છે.</p><p>તમારી જરૂરિયાત જણાવો — યોગ્ય સેવા અને આગળની પ્રક્રિયા સમજવા માટે અમારી સાથે વાત કરો.</p>
+        <div class="checks"><span><b>✓</b> વિવિધ સેવાઓ એક જ સ્થળે</span><span><b>✓</b> ગુજરાતી ભાષામાં સહાય</span><span><b>✓</b> વ્યક્તિગત માર્ગદર્શન</span><span><b>✓</b> પાલનપુરમાં સુવિધાજનક સ્થાન</span></div>
+      </div>
+    </div></section>
+
+    <section class="section contact" id="contact"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">અમારો સંપર્ક કરો</div><h2>ચાલો, તમારા કામની વાત કરીએ.</h2><p>કોઈપણ સેવા અંગે માહિતી અથવા માર્ગદર્શન માટે નિઃસંકોચ સંપર્ક કરો.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>સંપર્ક વિગતો</h3>
+          <div class="contact-line"><i>☎</i><div><small>મોબાઇલ / WhatsApp</small><strong><a href="tel:+919909910591">+91 99099 10591</a></strong></div></div>
+          <div class="contact-line"><i>✉</i><div><small>ઈમેલ</small><strong><a href="mailto:maa.palanpur@gmail.com">maa.palanpur@gmail.com</a></strong></div></div>
+          <div class="contact-line"><i>⌖</i><div><small>અમારું સરનામું</small><strong>S-B-7, Second Floor, Satyam City Complex,<br>New RTO, Palanpur, Gujarat</strong></div></div>
+          <a class="btn" href="https://wa.me/919909910591" target="_blank" rel="noopener">WhatsApp મેસેજ મોકલો ↗</a>
+        </div>
+        <div class="contact-card"><h3>તમારી જરૂરિયાત જણાવો</h3><p style="color:#6f6862">RTO, વીમા, લોન, ટાઇપિંગ કે કમ્પ્યુટર સર્વિસ — જે કામ હોય તેની વિગતો WhatsApp પર મોકલો.</p>
+          <p style="font-size:14px;color:#6f6862">સંચાલક: <strong style="color:#171419">P. D. Gosai</strong></p>
+          <a class="btn" href="tel:+919909910591">હમણાં કૉલ કરો ↗</a>
+        </div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> શ્રી Enterprise. સર્વ હક્ક સુરક્ષિત.</span><span>પાલનપુર, ગુજરાત | P. D. Gosai</span></div></footer>
+  <a class="float-wa" href="https://wa.me/919909910591" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
