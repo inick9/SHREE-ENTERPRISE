@@ -1,78 +1,664 @@
-<!doctype html>
-<html lang="gu">
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10263d">
-  <meta name="description" content="Shree Enterprise, પાલનપુર — ડ્રાઇવિંગ લાઇસન્સ, વાહન RC, વીમા નવીકરણ અને અન્ય RTO સેવાઓ માટે સહાય.">
+  <meta name="description" content="Shree Enterprise, Palanpur — Assistance with driving licences, vehicle RC, insurance renewals and other RTO services.">
+
   <title>Shree Enterprise</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Match the clean white and blue layout of the Shree Ram reference page. */
+    :root{--navy:#172b4d;--blue:#2583d7;--ink:#25354b;--muted:#697586;--pale:#f6f8fb;--line:#e8edf3}
+    body{background:#f7f9fc;color:#25354b;font-family:Inter,"DM Sans",sans-serif;line-height:1.65}
+    .topbar{background:#fff;color:#475569;border-bottom:1px solid #edf0f4}
+    .topbar a{color:#2583d7}
+    .site-header{height:64px;background:#28588f;box-shadow:none;border:0}
+    .brand{color:#fff}.brand strong{font-size:15px}.menu-toggle{color:#fff}
+    nav{color:#fff}nav a:hover{color:#d8ecff}nav .nav-cta{background:#fff;color:#28588f;border-radius:24px;padding:10px 18px}
+    .hero{background:linear-gradient(180deg,#f8fafc,#eef4fa)}
+    .hero-grid{min-height:530px;padding-top:42px;padding-bottom:50px}
+    h1{color:#172b4d;font-family:Inter,"DM Sans",sans-serif;font-size:clamp(40px,5vw,62px);letter-spacing:-2px;line-height:1.13}
+    h1 em{color:#2583d7}.hero-lead{color:#667085}
+    .eyebrow{color:#2583d7}
+    .btn-primary,.hero-actions .btn-primary,.form-submit{background:#2583d7;color:#fff;border-color:#2583d7;box-shadow:0 6px 15px #2583d729}
+    .btn-primary:hover{background:#176db8}.btn-outline{background:#fff;border-color:#d4dce7;color:#25354b}
+    .hero-visual:before,.visual-orbit{border-color:#d8e3ef}
+    .card-main{background:linear-gradient(145deg,#326da8,#193c69);box-shadow:0 22px 50px #17365c24}
+    .card-label{color:#b9d9fb}.float-chip{background:#fff;color:#25354b;box-shadow:0 10px 28px #17365c16;border:1px solid #edf0f4}
+    .float-chip b{color:#172b4d}.float-chip small{color:#718096}.chip-icon{background:#eaf3fd;color:#2583d7}
+    .hero-bottom{background:#fff;border-top:1px solid #edf0f4}.hero-bottom-inner{color:#64748b}.bottom-rule{background:#e5eaf0}
+    .section,.about-section{background:#f7f9fc}
+    .section-heading h2,.center-heading h2,.about-copy h2,.contact-copy h2{color:#172b4d;font-family:Inter,"DM Sans",sans-serif;letter-spacing:-.8px}
+    .section-heading>p,.center-heading p{color:#697586}
+    .service-card{background:#fff;border-color:#edf0f4;border-radius:12px;box-shadow:0 8px 25px #18375b08}
+    .service-card:hover{border-color:#c9ddf2;box-shadow:0 14px 30px #18375b12}
+    .service-card h3{color:#172b4d;font-family:Inter,"DM Sans",sans-serif}
+    .service-card p,.about-copy p,.process-step p{color:#697586}
+    .service-card>a,.text-link{color:#2583d7}
+    .service-icon{background:#edf5fd;color:#2583d7}.service-icon.green,.service-icon.teal,.service-icon.purple,.service-icon.rose{background:#edf5fd;color:#2583d7}
+    .about-section{background:#fff}.about-square{background:linear-gradient(145deg,#326da8,#193c69)}
+    .about-stamp{background:#fff;color:#2583d7;border-color:#f7f9fc}
+    .process-section{background:#f7f9fc}.process-step h3{color:#172b4d;font-family:Inter,"DM Sans",sans-serif}.step-icon{background:#eaf3fd;color:#2583d7}.step-no{color:#a9b7c8}
+    .contact-section{background:linear-gradient(120deg,#28588f,#1c4779)}
+    .contact-form{background:#fff;color:#25354b;box-shadow:0 15px 40px #122c4a25}
+    .contact-form h3{color:#172b4d;font-family:Inter,"DM Sans",sans-serif}.contact-form>p,.form-privacy{color:#7b8797}
+    .contact-form label{color:#475569}.contact-form input,.contact-form select,.contact-form textarea{background:#fbfcfe;border-color:#e1e7ef;color:#25354b;font-family:Inter,"DM Sans",sans-serif}
+    .contact-form input::placeholder,.contact-form textarea::placeholder{color:#98a2b3}
+    .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:#76afe2;box-shadow:0 0 0 3px #2583d71a}
+    .footer{background:#17365c;color:#d3deeb}.footer-brand{color:#fff}.footer-brand small{color:#b8d9fb}.footer-wa{color:#fff;border-color:#6e88a5}.footer-bottom{border-color:#ffffff20;color:#b7c5d6}
+    .whatsapp-float{box-shadow:0 8px 24px #0b804933}
+    @media(max-width:850px){#mainNav{background:#28588f;box-shadow:0 15px 20px #17365c24}}
+  </style>
 </head>
+
 <body>
-  <div class="topbar"><div class="container topbar-inner"><span>📍 પાલનપુર, ગુજરાત</span><a href="https://wa.me/919909910591" target="_blank" rel="noopener">WhatsApp: +91 99099 10591</a></div></div>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>📍 Palanpur, Gujarat</span>
+      <a href="https://wa.me/919909910591" target="_blank" rel="noopener">
+        WhatsApp: +91 99099 10591
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Shree Enterprise હોમ"><img class="brand-logo" src="assets/shree-enterprise-logo.svg" alt="Shree Enterprise લોગો"><span><strong>Shree ENTERPRISE</strong><small>RTO અને વાહન સેવાઓ</small></span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="મેનુ ખોલો" aria-expanded="false">☰</button>
-      <nav id="mainNav"><a href="#home">હોમ</a><a href="#services">અમારી સેવાઓ</a><a href="#about">અમારા વિશે</a><a href="#process">કાર્યપ્રક્રિયા</a><a href="#contact" class="nav-cta">સંપર્ક કરો</a></nav>
+
+      <a class="brand" href="#home" aria-label="Shree Enterprise Home">
+        <img class="brand-logo" src="assets/shree-enterprise-logo.svg" alt="Shree Enterprise Logo">
+        <span><strong>Shree Enterprise</strong></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#services">Our Services</a>
+        <a href="#about">About Us</a>
+        <a href="#process">How It Works</a>
+        <a href="#contact" class="nav-cta">Contact Us</a>
+      </nav>
+
     </div>
   </header>
 
   <main>
+
+    <!-- Hero Section -->
     <section class="hero" id="home">
       <div class="container hero-grid">
+
         <div class="hero-copy">
-          <div class="eyebrow"><span></span> તમારી સ્થાનિક RTO સેવા સહાય</div>
-          <h1>વાહન અને RTOનાં કામ,<br><em>હવે વધુ સરળ.</em></h1>
-          <p class="hero-lead">ડ્રાઇવિંગ લાઇસન્સ, RCનાં કામ અથવા વીમા નવીકરણમાં મદદ જોઈએ છે? Shree Enterprise પ્રક્રિયા સમજવામાં અને અરજી તૈયાર કરવામાં સહાય કરે છે.</p>
-          <div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/919909910591?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%2C%20મને%20RTO%20સેવા%20માટે%20મદદ%20જોઈએ%20છે." target="_blank" rel="noopener">WhatsApp પર વાત કરો <span>↗</span></a><a class="btn btn-outline" href="#services">સેવાઓ જુઓ</a></div>
-          <div class="hero-points"><span>✓ સ્પષ્ટ માર્ગદર્શન</span><span>✓ સ્થાનિક સહાય</span><span>✓ વ્યક્તિગત સહયોગ</span></div>
+
+          <div class="eyebrow">
+            <span></span>
+            Your Local Service Assistance
+          </div>
+
+          <h1>
+            Vehicle & Services,<br>
+            <em>Made Easier.</em>
+          </h1>
+
+          <p class="hero-lead">
+            Need help with driving licences, RC-related work or
+            insurance renewals? Shree Enterprise helps you
+            understand the process and prepare your applications.
+          </p>
+
+          <div class="hero-actions">
+
+            <a
+              class="btn btn-primary"
+              href="https://wa.me/919909910591?text=Hello%2C%20I%20need%20help%20with%20RTO%20services."
+              target="_blank"
+              rel="noopener"
+            >
+              Chat on WhatsApp <span>↗</span>
+            </a>
+
+            <a class="btn btn-outline" href="#services">
+              Explore Services
+            </a>
+
+          </div>
+
+          <div class="hero-points">
+            <span>✓ Clear Guidance</span>
+            <span>✓ Local Assistance</span>
+            <span>✓ Personalised Support</span>
+          </div>
+
         </div>
+
         <div class="hero-visual">
-          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-          <div class="visual-card card-main"><div class="card-icon">🚘</div><div class="card-label">તમારા વાહનનાં દસ્તાવેજો</div><h3>સેવા સહાય<br>એક જ સ્થળે.</h3><div class="card-line"></div><div class="mini-services"><span>ડ્રાઇવિંગ લાઇસન્સ</span><span>RC સેવાઓ</span><span>વીમા નવીકરણ</span></div></div>
-          <div class="float-chip chip-top"><span class="chip-icon">✓</span><span><b>ઉપયોગી માર્ગદર્શન</b><small>દરેક પગલે સહાય</small></span></div>
-          <div class="float-chip chip-bottom"><span class="chip-icon">📍</span><span><b>પાલનપુર, ગુજરાત</b><small>સ્થાનિક સેવા સહાય</small></span></div>
-          <div class="visual-dot dot-a"></div><div class="visual-dot dot-b"></div>
+
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+
+          <div class="visual-card card-main">
+
+            <div class="card-icon">🚘</div>
+
+            <div class="card-label">
+              Your Vehicle Documents
+            </div>
+
+            <h3>
+              All Your Service<br>
+              Assistance in One Place.
+            </h3>
+
+            <div class="card-line"></div>
+
+            <div class="mini-services">
+              <span>Driving Licence</span>
+              <span>RC Services</span>
+              <span>Insurance Renewal</span>
+            </div>
+
+          </div>
+
+          <div class="float-chip chip-top">
+            <span class="chip-icon">✓</span>
+            <span>
+              <b>Helpful Guidance</b>
+              <small>Support at Every Step</small>
+            </span>
+          </div>
+
+          <div class="float-chip chip-bottom">
+            <span class="chip-icon">📍</span>
+            <span>
+              <b>Palanpur, Gujarat</b>
+              <small>Local Service Assistance</small>
+            </span>
+          </div>
+
+          <div class="visual-dot dot-a"></div>
+          <div class="visual-dot dot-b"></div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <div class="container hero-bottom-inner">
+          <span>Assistance with Your Vehicle Documents</span>
+          <span class="bottom-rule"></span>
+          <span>Shree ENTERPRISE · PALANPUR</span>
         </div>
       </div>
-      <div class="hero-bottom"><div class="container hero-bottom-inner"><span>તમારા વાહનના દસ્તાવેજો માટે સહાય</span><span class="bottom-rule"></span><span>Shree ENTERPRISE · પાલનપુર</span></div></div>
+
     </section>
 
+    <!-- Services Section -->
     <section class="section services-section" id="services">
       <div class="container">
-        <div class="section-heading"><div><div class="eyebrow">અમે કઈ બાબતમાં મદદ કરી શકીએ</div><h2>અમારી સેવાઓ</h2></div><p>લાઇસન્સની અરજીઓથી લઈને વાહનના દસ્તાવેજો અને વીમા નવીકરણ સુધીની સામાન્ય જરૂરિયાતોમાં સહાય મેળવો.</p></div>
-        <div class="service-grid">
-          <article class="service-card"><div class="service-icon blue">▣</div><div class="service-number">01</div><h3>ડ્રાઇવિંગ લાઇસન્સ</h3><p>લર્નર લાઇસન્સ, નવું ડ્રાઇવિંગ લાઇસન્સ, નવીકરણ અને ડુપ્લિકેટ લાઇસન્સની અરજીમાં સહાય.</p><a href="#contact" data-service="ડ્રાઇવિંગ લાઇસન્સ">આ સેવા વિશે પૂછો <span>→</span></a></article>
-          <article class="service-card"><div class="service-icon orange">▤</div><div class="service-number">02</div><h3>RC સેવાઓ</h3><p>RC ટ્રાન્સફર, ડુપ્લિકેટ RC, સરનામું અપડેટ અને અન્ય રજિસ્ટ્રેશન સર્ટિફિકેટનાં કામ માટે માર્ગદર્શન.</p><a href="#contact" data-service="RC સેવાઓ">આ સેવા વિશે પૂછો <span>→</span></a></article>
-          <article class="service-card"><div class="service-icon green">♧</div><div class="service-number">03</div><h3>વીમા નવીકરણ</h3><p>કાર, ટુ-વ્હીલર અને કોમર્શિયલ વાહનના વીમા પૉલિસી નવીકરણમાં સહાય.</p><a href="#contact" data-service="વીમા નવીકરણ">આ સેવા વિશે પૂછો <span>→</span></a></article>
-          <article class="service-card"><div class="service-icon purple">⌁</div><div class="service-number">04</div><h3>વાહન રજિસ્ટ્રેશન</h3><p>નવા વાહનના રજિસ્ટ્રેશન અને સંબંધિત દસ્તાવેજોની જરૂરિયાત અંગે માર્ગદર્શન.</p><a href="#contact" data-service="વાહન રજિસ્ટ્રેશન">આ સેવા વિશે પૂછો <span>→</span></a></article>
-          <article class="service-card"><div class="service-icon teal">⇄</div><div class="service-number">05</div><h3>ટ્રાન્સફર અને NOC</h3><p>માલિકી ટ્રાન્સફર, આંતરરાજ્ય ટ્રાન્સફર અને NOC પ્રક્રિયા સમજવામાં સહાય.</p><a href="#contact" data-service="ટ્રાન્સફર અને NOC">આ સેવા વિશે પૂછો <span>→</span></a></article>
-          <article class="service-card"><div class="service-icon rose">◷</div><div class="service-number">06</div><h3>અન્ય RTO સહાય</h3><p>જ્યાં લાગુ પડે ત્યાં ફિટનેસ, પરમિટ, હાઇપોથેકેશન અપડેટ અને ઈ-ચલણ પ્રક્રિયા અંગે માર્ગદર્શન.</p><a href="#contact" data-service="અન્ય RTO સહાય">આ સેવા વિશે પૂછો <span>→</span></a></article>
+
+        <div class="section-heading">
+
+          <div>
+            <div class="eyebrow">HOW WE CAN HELP YOU</div>
+            <h2>Our Services</h2>
+          </div>
+
+          <p>
+            Get assistance with common requirements, from licence
+            applications and vehicle documentation to insurance renewals.
+          </p>
+
         </div>
-        <p class="section-note">સેવાની ઉપલબ્ધતા અને પાત્રતા વાહન, દસ્તાવેજો તથા લાગુ સરકારી નિયમો પર આધારિત છે. આગળ વધતાં પહેલાં અમને પૂછો.</p>
+
+        <div class="service-grid">
+
+
+
+           <!-- Service 05 -->
+          <article class="service-card">
+            <div class="service-icon teal">⇄</div>
+            <div class="service-number">01</div>
+
+            <h3>Driving Licence & Vahicle Service</h3>
+
+            <p>
+              Assistance with driving licences, RC services,
+              vehicle registration and
+              other Vehicle-related documentation.
+            </p>
+
+            <a href="#contact" data-service="RTO & Vehicle Services">
+              Enquire About This Service <span>→</span>
+            </a>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card">
+            <div class="service-icon green">♧</div>
+            <div class="service-number">02</div>
+
+            <h3>Insurance Renewal</h3>
+
+            <p>
+              Assistance with insurance policy renewals for cars,
+              two-wheelers and commercial vehicles.
+            </p>
+
+            <a href="#contact" data-service="Insurance Renewal">
+              Enquire About This Service <span>→</span>
+            </a>
+          </article>
+
+         
+          
+
+
+          <!-- Service 06 -->
+          <article class="service-card">
+            <div class="service-icon blue">💻</div>
+            <div class="service-number">03</div>
+
+            <h3>Software & Digital Solutions</h3>
+
+            <p>
+              Digital services, software assistance, online
+              solutions and technology support for individuals
+              and businesses.
+            </p>
+
+            <a href="#contact" data-service="Software & Digital Solutions">
+              Enquire About This Service <span>→</span>
+            </a>
+          </article>
+          
+          <!-- Service 06 -->
+          <article class="service-card">
+            <div class="service-icon blue">💻</div>
+            <div class="service-number">04</div>
+
+            <h3>Marketing Message Service</h3>
+
+            <p>
+            Promotional messages, marketing content, business
+            announcements and customer engagement solutions to
+            help businesses reach and connect with their audience.
+            </p>
+
+            <a href="#contact" data-service="Software & Digital Solutions">
+              Enquire About This Service <span>→</span>
+            </a>
+          </article>
+
+          <!-- Service 07 -->
+          <article class="service-card">
+            <div class="service-icon orange">⌨</div>
+            <div class="service-number">05</div>
+
+            <h3>Typing & Data Entry Services</h3>
+
+            <p>
+              Professional typing, document preparation,
+              data entry, form filling and digital document
+              management services.
+            </p>
+
+            <a href="#contact" data-service="Typing & Data Entry Services">
+              Enquire About This Service <span>→</span>
+            </a>
+          </article>
+
+          <!-- Service 08 -->
+          <article class="service-card">
+            <div class="service-icon purple">⚙</div>
+            <div class="service-number">06</div>
+
+            <h3>Computer & IT Support Services</h3>
+
+            <p>
+              Computer troubleshooting, software installation,
+              basic technical assistance and IT support
+              for everyday technology needs.
+            </p>
+
+            <a href="#contact" data-service="Computer & IT Support Services">
+              Enquire About This Service <span>→</span>
+            </a>
+          </article>
+
+        </div>
+
+        <p class="section-note">
+          Service availability and eligibility depend on the vehicle,
+          required documents and applicable government regulations.
+          Please contact us before proceeding.
+        </p>
+
       </div>
     </section>
 
-    <section class="about-section" id="about"><div class="container about-grid">
-      <div class="about-art"><div class="about-square"><img class="brand-logo2" src="assets/shree-enterprise-logo.svg" alt="Shree Enterprise logo"><div class="about-caption">SHREE ENTERPRISE<br><span>PALANPUR · GUJARAT</span></div></div><div class="about-stamp">LOCAL<br>SUPPORT</div></div>
-      <div class="about-copy"><div class="eyebrow">Shree ENTERPRISE વિશે</div><h2>તમારાં કામને આગળ ધપાવતું માર્ગદર્શન.</h2><p>વાહન અને RTOનાં કાગળિયાં કામ ગૂંચવણભર્યાં લાગી શકે છે. વ્યવહારુ સહાય, સ્પષ્ટ માહિતી અને અરજીનાં પગલાંમાં મદદથી પ્રક્રિયા સરળ બનાવવા Shree Enterprise તમારી સાથે છે.</p><p>પાલનપુર અને આસપાસના ગ્રાહકોને શું જરૂરી છે, શું તૈયાર રાખવું અને વાહન સંબંધિત કામ માટે ક્યાં આગળ વધવું તે સમજવામાં અમે મદદ કરીએ છીએ.</p><a class="text-link" href="#contact">અમારી ટીમ સાથે વાત કરો <span>→</span></a></div>
-    </div></section>
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
 
-    <section class="section process-section" id="process"><div class="container"><div class="center-heading"><div class="eyebrow">સરળ અને સીધી પ્રક્રિયા</div><h2>કામ કેવી રીતે થાય છે</h2><p>ઝડપી પૂછપરછથી શરૂઆત કરો. આગળનાં પગલાં સમજવામાં અમે મદદ કરીશું.</p></div>
-      <div class="process-grid"><div class="process-step"><div class="step-no">01</div><div class="step-icon">💬</div><h3>અમારો સંપર્ક કરો</h3><p>તમને કઈ સેવા જોઈએ છે તે જણાવો અને તમારી જરૂરિયાતની મૂળભૂત વિગતો આપો.</p></div><div class="process-step"><div class="step-no">02</div><div class="step-icon">📋</div><h3>જરૂરિયાતો સમજો</h3><p>જરૂરી દસ્તાવેજો, પ્રક્રિયા અને લાગુ સત્તાવાર જરૂરિયાતો સમજાવીએ છીએ.</p></div><div class="process-step"><div class="step-no">03</div><div class="step-icon">✓</div><h3>સહાય મેળવો</h3><p>સંબંધિત અરજીનાં પગલાં અને અનુસરણ માટે માર્ગદર્શન મેળવો.</p></div></div>
-    </div></section>
+        <div class="about-art">
 
-    <section class="contact-section" id="contact"><div class="container contact-grid"><div class="contact-copy"><div class="eyebrow light">ચાલો શરૂઆત કરીએ</div><h2>તમને શેમાં<br>મદદ જોઈએ છે?</h2><p>WhatsApp પર સંદેશ મોકલો. તમારી જરૂરિયાત જણાવો, અમે જવાબ આપીશું.</p><div class="contact-detail"><span class="detail-icon">📍</span><span><small>સ્થળ</small><b>પાલનપુર, ગુજરાત, ભારત</b></span></div><div class="contact-detail"><span class="detail-icon">☎</span><span><small>કૉલ / WHATSAPP</small><b>+91 99099 10591</b></span></div></div>
-      <form class="contact-form" id="enquiryForm"><h3>પૂછપરછ મોકલો</h3><p>WhatsApp ચેટ શરૂ કરવા તમારી વિગતો ભરો.</p><label for="customerName">તમારું નામ</label><input id="customerName" name="name" placeholder="તમારું નામ લખો" required><label for="serviceType">જોઈતી સેવા</label><select id="serviceType" name="service" required><option value="">સેવા પસંદ કરો</option><option>ડ્રાઇવિંગ લાઇસન્સ</option><option>RC સેવાઓ</option><option>વીમા નવીકરણ</option><option>વાહન રજિસ્ટ્રેશન</option><option>ટ્રાન્સફર અને NOC</option><option>અન્ય RTO સહાય</option></select><label for="customerMessage">સંદેશ</label><textarea id="customerMessage" name="message" rows="3" placeholder="તમારી જરૂરિયાત ટૂંકમાં જણાવો (વૈકલ્પિક)"></textarea><button class="btn btn-primary form-submit" type="submit">WhatsApp પર આગળ વધો <span>↗</span></button><small class="form-privacy">તમારો સંદેશ WhatsAppમાં ખુલશે. પ્રારંભિક પૂછપરછમાં પાસવર્ડ, OTP અથવા સંવેદનશીલ ઓળખ દસ્તાવેજો મોકલશો નહીં.</small></form>
-    </div></section>
+          <div class="about-square">
+
+            <img
+              class="brand-logo2"
+              src="assets/shree-enterprise-logo.svg"
+              alt="Shree Enterprise Logo"
+            >
+
+            <div class="about-caption">
+              SHREE ENTERPRISE<br>
+              <span>PALANPUR · GUJARAT</span>
+            </div>
+
+          </div>
+
+          <div class="about-stamp">
+            LOCAL<br>
+            SUPPORT
+          </div>
+
+        </div>
+
+        <div class="about-copy">
+
+          <div class="eyebrow">
+            ABOUT SHREE ENTERPRISE
+          </div>
+
+          <h2>
+            The Right Guidance to Move Your Work Forward.
+          </h2>
+
+          <p>
+            Shree Enterprise provides a range of reliable services designed
+            to make everyday tasks easier for individuals and businesses.
+            From vehicle-related services to insurance renewals,
+            digital solutions and marketing support, we offer practical
+            assistance with a focus on convenience and customer satisfaction.
+          </p>
+
+          <p>
+            We also provide typing and data entry, document preparation,
+            computer and IT support, and other digital services. Serving
+            Palanpur and nearby areas, our goal is to deliver clear guidance,
+            dependable support and convenient solutions to meet your needs.
+          </p>
+
+          <a class="text-link" href="#contact">
+            Talk to Our Team <span>→</span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process-section" id="process">
+      <div class="container">
+
+        <div class="center-heading">
+
+          <div class="eyebrow">
+            SIMPLE AND STRAIGHTFORWARD PROCESS
+          </div>
+
+          <h2>How It Works</h2>
+
+          <p>
+            Start with a quick enquiry. We will help you
+            understand the next steps.
+          </p>
+
+        </div>
+
+        <div class="process-grid">
+
+          <!-- Step 01 -->
+          <div class="process-step">
+
+            <div class="step-no">01</div>
+            <div class="step-icon">💬</div>
+
+            <h3>Contact Us</h3>
+
+            <p>
+              Tell us which service you need and share
+              the basic details of your requirements.
+            </p>
+
+          </div>
+
+          <!-- Step 02 -->
+          <div class="process-step">
+
+            <div class="step-no">02</div>
+            <div class="step-icon">📋</div>
+
+            <h3>Understand the Requirements</h3>
+
+            <p>
+              We explain the required documents, procedures
+              and applicable official requirements.
+            </p>
+
+          </div>
+
+          <!-- Step 03 -->
+          <div class="process-step">
+
+            <div class="step-no">03</div>
+            <div class="step-icon">✓</div>
+
+            <h3>Get Assistance</h3>
+
+            <p>
+              Receive guidance with the relevant application
+              steps and follow-up process.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+
+        <div class="contact-copy">
+
+          <div class="eyebrow light">
+            LET'S GET STARTED
+          </div>
+
+          <h2>
+            How Can We<br>
+            Help You?
+          </h2>
+
+          <p>
+            Send us a message on WhatsApp. Tell us what
+            assistance you need, and we will get back to you.
+          </p>
+
+          <div class="contact-detail">
+
+            <span class="detail-icon">📍</span>
+
+            <span>
+              <small>LOCATION</small>
+              <b>Palanpur, Gujarat, India</b>
+            </span>
+
+          </div>
+
+          <div class="contact-detail">
+
+            <span class="detail-icon">☎</span>
+
+            <span>
+              <small>CALL / WHATSAPP</small>
+              <b>+91 99099 10591</b>
+            </span>
+
+          </div>
+
+        </div>
+
+        <!-- Enquiry Form -->
+        <form class="contact-form" id="enquiryForm">
+
+          <h3>Send an Enquiry</h3>
+
+          <p>
+            Fill in your details to start a WhatsApp conversation.
+          </p>
+
+          <label for="customerName">
+            Your Name
+          </label>
+
+          <input
+            id="customerName"
+            name="name"
+            placeholder="Enter your name"
+            required
+          >
+
+          <label for="serviceType">
+            Service Required
+          </label>
+
+          <select id="serviceType" name="service" required>
+
+            <option value="">
+              Select a Service
+            </option>
+
+            <option>Driving Licence</option>
+            <option>RC Services</option>
+            <option>Insurance Renewal</option>
+            <option>Vehicle Registration</option>
+            <option>Transfer and NOC</option>
+            <option>Other RTO Assistance</option>         
+            <option>RTO & Vehicle Services</option>
+            <option>Software & Digital Solutions</option>
+            <option>Typing & Data Entry Services</option>
+            <option>Computer & IT Support Services</option>
+
+          </select>
+
+          <label for="customerMessage">
+            Message
+          </label>
+
+          <textarea
+            id="customerMessage"
+            name="message"
+            rows="3"
+            placeholder="Briefly describe your requirements (optional)"
+          ></textarea>
+
+          <button class="btn btn-primary form-submit" type="submit">
+            Continue on WhatsApp <span>↗</span>
+          </button>
+
+          <small class="form-privacy">
+            Your message will open in WhatsApp. Please do not send
+            passwords, OTPs or sensitive identity documents during
+            your initial enquiry.
+          </small>
+
+        </form>
+
+      </div>
+    </section>
+
   </main>
 
-  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/shree-enterprise-logo.svg" alt="Shree Enterprise લોગો"><span><strong>Shree ENTERPRISE</strong><small>RTO અને વાહન સેવાઓ</small></span></a><p>પાલનપુરમાં લાઇસન્સ, RC, વીમા નવીકરણ અને અન્ય વાહન સંબંધિત સેવાઓ માટે સ્થાનિક સહાય.</p><a class="footer-wa" href="https://wa.me/919909910591" target="_blank" rel="noopener">WhatsApp કરો ↗</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Shree Enterprise. સર્વ હક્ક સુરક્ષિત.</span><span>સ્વતંત્ર કન્સલ્ટન્સી · સરકારી વેબસાઇટ નથી</span></div></footer>
-  <a class="whatsapp-float" href="https://wa.me/919909910591?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%2C%20મારે%20એક%20પૂછપરછ%20છે." target="_blank" rel="noopener" aria-label="Shree Enterprise સાથે WhatsApp પર વાત કરો">☏</a>
+  <!-- Footer -->
+  <footer class="footer">
+
+    <div class="container footer-main">
+
+      <a class="brand footer-brand" href="#home">
+
+        <img
+          class="brand-logo"
+          src="assets/shree-enterprise-logo.svg"
+          alt="Shree Enterprise Logo"
+        >
+
+        <span>
+          <strong>SHREE ENTERPRISE</strong>
+        </span>
+
+      </a>
+
+      <p>
+        Local assistance in Palanpur for driving licences,
+        RC services, insurance renewals and other vehicle-related services.
+      </p>
+
+      <a
+        class="footer-wa"
+        href="https://wa.me/919909910591"
+        target="_blank"
+        rel="noopener"
+      >
+        Chat on WhatsApp ↗
+      </a>
+
+    </div>
+
+    <div class="container footer-bottom">
+
+      <span>
+        © <span id="year"></span> Shree Enterprise. All Rights Reserved.
+      </span>
+
+      <span>
+        Independent Consultancy · Not a Government Website
+      </span>
+
+    </div>
+
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/919909910591?text=Hello%2C%20I%20have%20an%20enquiry."
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with Shree Enterprise on WhatsApp"
+  >
+    ☏
+  </a>
+
+  <!-- JavaScript -->
   <script src="script.js"></script>
+
 </body>
 </html>
